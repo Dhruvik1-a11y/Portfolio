@@ -1,0 +1,69 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+body {
+  background-color: #0a0d12;
+  color: #e9edf3;
+}
+
+::selection {
+  background-color: #e6a93a;
+  color: #0a0d12;
+}
+
+/* Thin, dev-tool style scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: #0a0d12;
+}
+::-webkit-scrollbar-thumb {
+  background: #1a2029;
+  border-radius: 999px;
+  border: 2px solid #0a0d12;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #2a3240;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+/* Visible keyboard focus ring for accessibility */
+a:focus-visible,
+button:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid #e6a93a;
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.bg-dot-grid {
+  background-image: radial-gradient(
+    rgba(233, 237, 243, 0.14) 1px,
+    transparent 1px
+  );
+  background-size: 22px 22px;
+}
